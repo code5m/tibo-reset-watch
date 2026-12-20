@@ -1,9 +1,9 @@
 {
   "version": 1,
   "lastSuccessAt": null,
-  "lastFailureAt": "2026-12-20T14:46:41.453Z",
+  "lastFailureAt": "2026-12-20T18:56:15.590Z",
   "lastDailyHeartbeatDate": null,
-  "consecutiveFailures": 285,
+  "consecutiveFailures": 286,
   "failureAlertedForStreak": false,
   "lastError": "public-feed: Public Feed is stale; last success: 2026-08-23T15:45:04.635Z",
   "lastSource": null,
